@@ -1,1 +1,1 @@
-Follow this [link](index.html) for the Library Documentation
+Follow this [link](html/index.html) for the Library Documentation
